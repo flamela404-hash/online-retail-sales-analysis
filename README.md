@@ -1,8 +1,9 @@
 # online-retail-sales-analysis
 
-# GOAL: find  which product and which country generate the most revenue for the company using 525k+ transactions from the UCI Online Retail II dataset
+# GOAL 
+- find  which product and which country generate the most revenue for the company using 525k+ transactions from the UCI Online Retail II dataset
 
-# Tools used in this project : excel power query -data cleaning , filtering
+# Tools used in this project 
 - **excel power pivot ( data model )** handling over 500k rows efficiently
 - **pivot tables/charts** aggregation and visualization
 - **Power Bi** - dashboards and trends
