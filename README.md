@@ -22,6 +22,4 @@
 
 ![Top 5 countries by revenue](top5_countries.png)
 
-![Top 5 products by revenue](top5_products.png)
-
 # Status : in progress.
