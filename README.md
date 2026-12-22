@@ -22,6 +22,12 @@
 | **Top Product** | **REGENCY CAKESTAND 3 TIER** — £170,078.51 |
 
 ![Top 5 countries by revenue](top5_countries.png)
-![Top 5 products by revenue](top5_countries.png)
 
-# Status : in progress.
+![Top 5 products by revenue](top5_products.png)
+
+# Dashboard: for Top5 Countries and Products By revenue
+
+![Dashboard for top 5 countries and products by revenue](Online_retail_dashboard.png)
+
+
+# # Status : completed .
