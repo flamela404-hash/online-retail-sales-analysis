@@ -3,7 +3,7 @@
 # "Tools used in this project : excel power query -data cleaning , filtering"
 - **excel power pivot ( data model )** handling over 500k rows efficiently
 - **pivot tables/charts** aggregation and visualization
-- **tableau** - dashboards ( In progress )
+- **Power Bi** - dashboards and trends 
 # Data Cleaning Process
 - Filtered out canceled orders (`Quantity <= 0`)
 - removed negativite prices/zeros(`Price <= 0`)
